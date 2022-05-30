@@ -1,1 +1,1 @@
-[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/i_dominguezb_uniandes_edu_co/EQuu9EJu-ARIuAjnts5AcO0BzKdrFNJHfKXwtvekG1_q9A?e=GGYkEV){:target="_blank" rel="noopener"}
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/i_dominguezb_uniandes_edu_co/EQuu9EJu-ARIuAjnts5AcO0BzKdrFNJHfKXwtvekG1_q9A?e=GGYkEV)
